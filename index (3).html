@@ -1,0 +1,1595 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Электрик Бишкек | Ишенимдүү электриктер маркетплейси Кыргызстан</title>
+  <meta name="description" content="Бишкек жана Кыргызстан боюнча верификацияланган электриктер. Розетка орнотуу, проводка, люстра жана щит чогутуу. Тез жана коопсуз кызматтар." />
+  <meta name="keywords" content="электрик Бишкек, электрик заказ КР, электрик табуу, услуги электрика Бишкек, проводка монтаж, ремонт электрики" />
+  <link rel="canonical" href="https://elektrik.kg" />
+
+  <meta property="og:title" content="Электрик Бишкек — Ишенимдүү адистер" />
+  <meta property="og:description" content="Верификацияланган электриктерди тез табыңыз. Сапат жана кепилдик." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ky_KG" />
+
+  <meta name="geo.region" content="KG" />
+  <meta name="geo.placename" content="Bishkek" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geologica:wght@300;400;600;700&family=Unbounded:wght@400;600;700;900&display=swap" rel="stylesheet" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Электрик.кг",
+    "url": "https://elektrik.kg",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://elektrik.kg/search?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Elektrik.kg",
+    "description": "Кыргызстандагы верификацияланган электриктер платформасы",
+    "url": "https://elektrik.kg",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Bishkek",
+      "addressCountry": "KG"
+    },
+    "founder": {
+      "@type": "Person",
+      "name": "Марсел"
+    }
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #0F0D0B;
+      --bg2: #161412;
+      --card: #1C1917;
+      --card2: #242220;
+      --yellow: #F7B731;
+      --orange: #F26419;
+      --green: #22C55E;
+      --white: #FFFFFF;
+      --gray: #8A8580;
+      --gray2: #5A5550;
+      --border: rgba(247,183,49,0.15);
+      --tr: all 0.3s ease;
+    }
+
+    *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--white);
+      font-family: 'Geologica', sans-serif;
+      overflow-x: hidden;
+      line-height: 1.65;
+    }
+
+    h1,h2,h3,.logo-text { font-family: 'Unbounded', sans-serif; }
+
+    /* ─── REVEAL ─── */
+    .reveal {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: opacity 0.75s ease, transform 0.75s ease;
+    }
+    .reveal.visible { opacity:1; transform:translateY(0); }
+    .reveal-delay-1 { transition-delay: 0.1s; }
+    .reveal-delay-2 { transition-delay: 0.2s; }
+    .reveal-delay-3 { transition-delay: 0.3s; }
+    .reveal-delay-4 { transition-delay: 0.4s; }
+
+    /* ─── NAV ─── */
+    #navbar {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 24px 6%;
+      z-index: 900;
+      transition: var(--tr);
+    }
+    #navbar.scrolled {
+      padding: 14px 6%;
+      background: rgba(15,13,11,0.96);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .logo { display:flex; align-items:center; gap:10px; text-decoration:none; }
+    .logo-bolt { font-size:1.4rem; }
+    .logo-text { font-size:1.2rem; color:var(--yellow); letter-spacing:0.03em; }
+
+    .nav-links {
+      display: flex;
+      gap: 32px;
+      list-style: none;
+    }
+    .nav-links a {
+      color: var(--gray);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 400;
+      transition: var(--tr);
+    }
+    .nav-links a:hover { color: var(--yellow); }
+
+    .nav-actions { display:flex; gap:12px; align-items:center; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 22px;
+      border-radius: 8px;
+      font-family: 'Geologica', sans-serif;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--tr);
+      border: none;
+      text-decoration: none;
+    }
+    .btn-outline {
+      background: transparent;
+      color: var(--white);
+      border: 1px solid var(--border);
+    }
+    .btn-outline:hover {
+      border-color: var(--yellow);
+      color: var(--yellow);
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--yellow), var(--orange));
+      color: #000;
+    }
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(247,183,49,0.35);
+    }
+    .btn-lg { padding: 16px 36px; font-size: 1rem; border-radius: 10px; }
+    .btn-dark {
+      background: rgba(0,0,0,0.5);
+      color: var(--white);
+      border: 1px solid rgba(255,255,255,0.15);
+    }
+    .btn-dark:hover {
+      background: rgba(0,0,0,0.8);
+      transform: translateY(-2px);
+    }
+
+    /* ─── HERO ─── */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 140px 6% 80px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -20%;
+      right: -10%;
+      width: 600px; height: 600px;
+      background: radial-gradient(circle, rgba(242,100,25,0.12), transparent 70%);
+      pointer-events: none;
+    }
+    .hero::after {
+      content: '';
+      position: absolute;
+      bottom: -10%;
+      left: -5%;
+      width: 400px; height: 400px;
+      background: radial-gradient(circle, rgba(247,183,49,0.08), transparent 70%);
+      pointer-events: none;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(247,183,49,0.1);
+      border: 1px solid rgba(247,183,49,0.3);
+      padding: 6px 16px;
+      border-radius: 50px;
+      font-size: 0.8rem;
+      color: var(--yellow);
+      margin-bottom: 28px;
+      font-weight: 600;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 5.5vw, 4.2rem);
+      line-height: 1.15;
+      margin-bottom: 20px;
+      max-width: 800px;
+    }
+    .hero h1 .accent { color: var(--yellow); }
+    .hero h1 .accent2 { color: var(--orange); }
+
+    .hero-sub {
+      color: var(--gray);
+      font-size: 1.1rem;
+      margin-bottom: 40px;
+      max-width: 520px;
+    }
+
+    .search-box {
+      width: 100%;
+      max-width: 780px;
+      background: var(--white);
+      border-radius: 14px;
+      padding: 8px;
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      margin-bottom: 24px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+    }
+    .search-box input {
+      flex: 1;
+      border: none;
+      outline: none;
+      font-family: 'Geologica', sans-serif;
+      font-size: 0.95rem;
+      padding: 10px 14px;
+      color: #111;
+      background: transparent;
+    }
+    .search-city {
+      padding: 10px 14px;
+      border-left: 1px solid #e5e5e5;
+      color: #555;
+      font-size: 0.9rem;
+      white-space: nowrap;
+    }
+
+    .quick-tags {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 8px;
+    }
+    .tag {
+      padding: 7px 16px;
+      border-radius: 50px;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.1);
+      font-size: 0.82rem;
+      color: var(--gray);
+      cursor: pointer;
+      transition: var(--tr);
+      white-space: nowrap;
+    }
+    .tag:hover, .tag.active {
+      background: var(--yellow);
+      border-color: var(--yellow);
+      color: #000;
+      font-weight: 600;
+    }
+
+    /* ─── STATS ─── */
+    .stats-bar {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      background: var(--card);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .stat-item {
+      padding: 40px 20px;
+      text-align: center;
+      border-right: 1px solid var(--border);
+      transition: var(--tr);
+    }
+    .stat-item:last-child { border-right: none; }
+    .stat-item:hover { background: rgba(247,183,49,0.04); }
+    .stat-num {
+      font-family: 'Unbounded', sans-serif;
+      font-size: clamp(1.8rem, 3vw, 2.8rem);
+      font-weight: 700;
+      background: linear-gradient(135deg, var(--yellow), var(--orange));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      display: block;
+      line-height: 1;
+      margin-bottom: 8px;
+    }
+    .stat-label { color: var(--gray); font-size: 0.85rem; }
+
+    /* ─── SECURITY ─── */
+    .security-banner {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0;
+      background: linear-gradient(135deg, #14532D, #166534);
+      padding: 18px 6%;
+    }
+    .sec-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 28px;
+      border-right: 1px solid rgba(255,255,255,0.15);
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+    .sec-item:last-child { border-right: none; }
+    .sec-icon { font-size: 1.1rem; }
+
+    /* ─── SECTIONS SHARED ─── */
+    .section { padding: 90px 6%; }
+    .section-header {
+      text-align: center;
+      margin-bottom: 56px;
+    }
+    .section-header .eyebrow {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--orange);
+      margin-bottom: 12px;
+    }
+    .section-header h2 {
+      font-size: clamp(1.6rem, 3vw, 2.4rem);
+      margin-bottom: 12px;
+    }
+    .section-header p { color: var(--gray); max-width: 520px; margin: 0 auto; }
+
+    /* ─── CATEGORIES ─── */
+    .categories-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+    .cat-card {
+      background: var(--card);
+      border: 1px solid rgba(255,255,255,0.05);
+      border-radius: 16px;
+      padding: 28px 20px;
+      text-align: center;
+      cursor: pointer;
+      transition: var(--tr);
+      position: relative;
+      overflow: hidden;
+    }
+    .cat-card::before {
+      content:'';
+      position:absolute;
+      inset:0;
+      background: linear-gradient(135deg, rgba(247,183,49,0.06), transparent);
+      opacity:0;
+      transition: var(--tr);
+    }
+    .cat-card:hover { border-color: var(--yellow); transform: translateY(-6px); box-shadow: 0 12px 30px rgba(247,183,49,0.1); }
+    .cat-card:hover::before { opacity:1; }
+    .cat-emoji { font-size: 2.4rem; display:block; margin-bottom: 12px; }
+    .cat-card h3 { font-family: 'Unbounded', sans-serif; font-size: 0.75rem; font-weight: 600; margin-bottom: 6px; line-height: 1.4; }
+    .cat-count { color: var(--gray); font-size: 0.8rem; }
+
+    /* ─── HOW IT WORKS ─── */
+    .how-section { background: var(--bg2); }
+
+    .tabs-wrapper { max-width: 860px; margin: 0 auto; }
+    .tab-btns {
+      display: flex;
+      justify-content: center;
+      background: var(--card);
+      border-radius: 12px;
+      padding: 6px;
+      gap: 6px;
+      margin-bottom: 48px;
+      width: fit-content;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .tab-btn {
+      padding: 12px 28px;
+      border-radius: 8px;
+      background: transparent;
+      border: none;
+      font-family: 'Geologica', sans-serif;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--gray);
+      cursor: pointer;
+      transition: var(--tr);
+    }
+    .tab-btn.active {
+      background: linear-gradient(135deg, var(--yellow), var(--orange));
+      color: #000;
+    }
+
+    .tab-pane { display:none; }
+    .tab-pane.active { display:grid; grid-template-columns: repeat(4, 1fr); gap:20px; }
+
+    .step-card {
+      background: var(--card);
+      border: 1px solid rgba(255,255,255,0.05);
+      border-radius: 16px;
+      padding: 28px 20px;
+      text-align: center;
+      position: relative;
+    }
+    .step-num {
+      width: 44px; height: 44px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--yellow), var(--orange));
+      color: #000;
+      font-family: 'Unbounded', sans-serif;
+      font-weight: 700;
+      font-size: 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 16px;
+    }
+    .step-card h4 { font-family: 'Unbounded', sans-serif; font-size: 0.8rem; margin-bottom: 8px; }
+    .step-card p { color: var(--gray); font-size: 0.83rem; }
+
+    /* ─── ELECTRICIANS ─── */
+    .electricians-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .e-card {
+      background: var(--card);
+      border: 1px solid rgba(255,255,255,0.05);
+      border-radius: 20px;
+      padding: 24px;
+      position: relative;
+      transition: var(--tr);
+    }
+    .e-card:hover { border-color: var(--border); transform: translateY(-4px); box-shadow: 0 16px 40px rgba(0,0,0,0.3); }
+
+    .e-badge {
+      position: absolute;
+      top: 16px; right: 16px;
+      font-family: 'Unbounded', sans-serif;
+      font-size: 0.65rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 6px;
+      letter-spacing: 0.05em;
+    }
+    .badge-top { background: var(--orange); color:#fff; }
+    .badge-new { background: var(--green); color:#fff; }
+
+    .e-head { display:flex; gap:14px; margin-bottom:18px; align-items:flex-start; }
+
+    .avatar {
+      width: 56px; height: 56px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Unbounded', sans-serif;
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: #000;
+      position: relative;
+      flex-shrink: 0;
+    }
+    .online-dot {
+      width: 12px; height: 12px;
+      background: var(--green);
+      border: 2px solid var(--card);
+      border-radius: 50%;
+      position: absolute;
+      bottom: 1px; right: 1px;
+    }
+    .e-name { font-family: 'Unbounded', sans-serif; font-size: 0.85rem; font-weight: 600; margin-bottom: 4px; }
+    .e-stars { color: var(--yellow); font-size: 0.9rem; }
+    .e-rating-num { color: var(--gray); font-size: 0.8rem; margin-left: 4px; }
+    .e-verified { color: var(--green); font-size: 0.75rem; font-weight: 600; margin-top: 4px; display:flex; align-items:center; gap:4px; }
+
+    .e-stats {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .e-stat {
+      background: var(--card2);
+      border-radius: 8px;
+      padding: 10px 12px;
+    }
+    .e-stat-label { color: var(--gray); font-size: 0.72rem; margin-bottom: 2px; }
+    .e-stat-val { font-weight: 600; font-size: 0.88rem; }
+
+    .e-tags { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:16px; }
+    .e-tag {
+      background: rgba(247,183,49,0.08);
+      border: 1px solid rgba(247,183,49,0.2);
+      color: var(--yellow);
+      padding: 3px 10px;
+      border-radius: 50px;
+      font-size: 0.72rem;
+      font-weight: 600;
+    }
+
+    .e-price {
+      font-family: 'Unbounded', sans-serif;
+      font-size: 1.15rem;
+      color: var(--yellow);
+      margin-bottom: 14px;
+    }
+    .e-price span { color: var(--gray); font-size: 0.75rem; font-family: 'Geologica', sans-serif; font-weight: 400; }
+
+    /* ─── REVIEWS ─── */
+    .reviews-section { background: var(--bg2); }
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .review-card {
+      background: var(--card);
+      border: 1px solid rgba(255,255,255,0.05);
+      border-radius: 16px;
+      padding: 28px;
+      transition: var(--tr);
+    }
+    .review-card:hover { border-color: var(--border); }
+    .review-stars { color: var(--yellow); font-size: 1rem; margin-bottom: 14px; }
+    .review-text { color: #ccc; font-size: 0.9rem; line-height: 1.7; margin-bottom: 20px; font-style: italic; }
+    .review-author { display:flex; align-items:center; gap:12px; }
+    .review-avatar {
+      width: 42px; height: 42px;
+      border-radius: 50%;
+      background: var(--card2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.85rem;
+      color: var(--yellow);
+    }
+    .review-name { font-weight: 600; font-size: 0.88rem; }
+    .review-meta { color: var(--gray); font-size: 0.75rem; }
+
+    /* ─── ANTI FRAUD ─── */
+    .anti-fraud-section { background: var(--bg); }
+    .anti-fraud-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: start;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .fraud-list { list-style: none; }
+    .fraud-list li {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      margin-bottom: 20px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+    }
+    .fraud-list li:last-child { border-bottom: none; margin-bottom: 0; }
+    .fraud-icon {
+      width: 40px; height: 40px;
+      border-radius: 10px;
+      background: rgba(247,183,49,0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+    .fraud-text h4 { font-family: 'Unbounded', sans-serif; font-size: 0.8rem; margin-bottom: 4px; }
+    .fraud-text p { color: var(--gray); font-size: 0.83rem; }
+
+    .protection-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px;
+      position: sticky;
+      top: 100px;
+    }
+    .protection-card h3 {
+      font-family: 'Unbounded', sans-serif;
+      font-size: 1rem;
+      margin-bottom: 6px;
+    }
+    .protection-card .sub { color: var(--gray); font-size: 0.82rem; margin-bottom: 24px; }
+    .protocol-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+      font-size: 0.85rem;
+    }
+    .protocol-item:last-child { border-bottom: none; }
+    .protocol-num {
+      width: 28px; height: 28px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--yellow), var(--orange));
+      color: #000;
+      font-weight: 700;
+      font-size: 0.75rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .protocol-check { color: var(--green); font-size: 0.8rem; margin-left: auto; font-weight: 600; }
+
+    /* ─── CTA ─── */
+    .cta-section {
+      padding: 100px 6%;
+      text-align: center;
+      background: linear-gradient(135deg, rgba(242,100,25,0.12), rgba(247,183,49,0.06));
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .cta-section h2 { font-size: clamp(1.8rem, 3.5vw, 2.8rem); margin-bottom: 16px; }
+    .cta-section p { color: var(--gray); margin-bottom: 40px; font-size: 1rem; }
+    .cta-buttons { display:flex; justify-content:center; gap:16px; flex-wrap:wrap; }
+
+    /* ─── FOOTER ─── */
+    footer {
+      padding: 70px 6% 30px;
+      border-top: 1px solid rgba(255,255,255,0.06);
+    }
+    .footer-top {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 50px;
+      margin-bottom: 50px;
+    }
+    .footer-col h4 {
+      font-family: 'Unbounded', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--yellow);
+      margin-bottom: 18px;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+    .footer-col p, .footer-col a {
+      color: var(--gray);
+      font-size: 0.86rem;
+      line-height: 2;
+      display: block;
+      text-decoration: none;
+      transition: var(--tr);
+    }
+    .footer-col a:hover { color: var(--yellow); }
+    .footer-brand-desc { color: var(--gray); font-size: 0.86rem; margin-top: 14px; line-height: 1.7; }
+    .footer-bottom {
+      padding-top: 24px;
+      border-top: 1px solid rgba(255,255,255,0.06);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .footer-bottom p { color: var(--gray2); font-size: 0.78rem; }
+    .footer-bottom a { color: var(--gray); font-size: 0.78rem; text-decoration:none; }
+    .footer-bottom a:hover { color: var(--yellow); }
+    .made-by { color: var(--gray2); font-size: 0.78rem; }
+    .made-by span { color: var(--yellow); font-weight: 600; }
+
+    /* ─── MODAL ─── */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.85);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 1000;
+      padding: 20px;
+    }
+    .modal-overlay.open { display:flex; }
+
+    .modal-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 40px;
+      width: 100%;
+      max-width: 440px;
+      position: relative;
+    }
+    .modal-close {
+      position: absolute;
+      top: 16px; right: 16px;
+      background: var(--card2);
+      border: none;
+      color: var(--gray);
+      width: 36px; height: 36px;
+      border-radius: 50%;
+      cursor: pointer;
+      font-size: 1.1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: var(--tr);
+    }
+    .modal-close:hover { color: var(--white); }
+
+    .modal-title { font-family: 'Unbounded', sans-serif; font-size: 1.1rem; margin-bottom: 6px; }
+    .modal-sub { color: var(--gray); font-size: 0.83rem; margin-bottom: 24px; }
+
+    .modal-tabs {
+      display: flex;
+      background: var(--card2);
+      border-radius: 10px;
+      padding: 4px;
+      gap: 4px;
+      margin-bottom: 24px;
+    }
+    .modal-tab {
+      flex: 1;
+      padding: 10px;
+      border-radius: 8px;
+      background: transparent;
+      border: none;
+      font-family: 'Geologica', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--gray);
+      cursor: pointer;
+      transition: var(--tr);
+    }
+    .modal-tab.active { background: linear-gradient(135deg, var(--yellow), var(--orange)); color:#000; }
+
+    .form-group { margin-bottom: 14px; }
+    .form-group label { display:block; font-size: 0.8rem; color: var(--gray); margin-bottom: 6px; font-weight: 600; }
+    .form-input {
+      width: 100%;
+      background: var(--card2);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 8px;
+      padding: 12px 14px;
+      color: var(--white);
+      font-family: 'Geologica', sans-serif;
+      font-size: 0.9rem;
+      outline: none;
+      transition: var(--tr);
+    }
+    .form-input:focus { border-color: var(--yellow); }
+    .form-input::placeholder { color: var(--gray2); }
+
+    .pro-note {
+      background: rgba(247,183,49,0.08);
+      border: 1px solid rgba(247,183,49,0.25);
+      border-radius: 8px;
+      padding: 12px 14px;
+      font-size: 0.8rem;
+      color: var(--yellow);
+      margin-bottom: 16px;
+      display: none;
+    }
+    .pro-note.show { display:block; }
+
+    /* ─── TOAST ─── */
+    #toast {
+      position: fixed;
+      bottom: -80px;
+      right: 24px;
+      background: var(--card2);
+      border: 1px solid var(--border);
+      color: var(--white);
+      padding: 14px 22px;
+      border-radius: 12px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      z-index: 2000;
+      transition: bottom 0.4s cubic-bezier(0.34,1.56,0.64,1);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      max-width: 320px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.5);
+    }
+    #toast.show { bottom: 24px; }
+    .toast-icon { font-size: 1.1rem; }
+
+    /* ─── HAMBURGER ─── */
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      background: none;
+      border: none;
+      padding: 4px;
+    }
+    .hamburger span {
+      display: block;
+      width: 24px; height: 2px;
+      background: var(--white);
+      border-radius: 2px;
+      transition: var(--tr);
+    }
+
+    /* ─── MOBILE MENU ─── */
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(15,13,11,0.98);
+      z-index: 800;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 28px;
+    }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a {
+      font-family: 'Unbounded', sans-serif;
+      font-size: 1.4rem;
+      color: var(--white);
+      text-decoration: none;
+      transition: var(--tr);
+    }
+    .mobile-menu a:hover { color: var(--yellow); }
+    .mobile-menu-close {
+      position: absolute;
+      top: 24px; right: 24px;
+      background: none;
+      border: none;
+      color: var(--gray);
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+
+    /* ─── RESPONSIVE ─── */
+    @media (max-width: 1100px) {
+      .categories-grid { grid-template-columns: repeat(4, 1fr); }
+      .electricians-grid { grid-template-columns: repeat(2, 1fr); }
+      .reviews-grid { grid-template-columns: repeat(2, 1fr); }
+      .footer-top { grid-template-columns: 1fr 1fr; }
+      .anti-fraud-grid { gap: 40px; }
+    }
+    @media (max-width: 900px) {
+      .stats-bar { grid-template-columns: repeat(2, 1fr); }
+      .stat-item { border-bottom: 1px solid var(--border); }
+      .categories-grid { grid-template-columns: repeat(2, 1fr); }
+      .tab-pane.active { grid-template-columns: repeat(2, 1fr); }
+      .anti-fraud-grid { grid-template-columns: 1fr; }
+      .protection-card { position: static; }
+    }
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      .nav-actions .btn-outline { display: none; }
+      .hamburger { display: flex; }
+      .electricians-grid { grid-template-columns: 1fr; }
+      .reviews-grid { grid-template-columns: 1fr; }
+      .footer-top { grid-template-columns: 1fr; gap: 30px; }
+      .footer-bottom { flex-direction: column; text-align: center; }
+      .security-banner { flex-direction: column; align-items: center; }
+      .sec-item { border-right: none; border-bottom: 1px solid rgba(255,255,255,0.1); width: 100%; justify-content: center; }
+      .sec-item:last-child { border-bottom: none; }
+      .search-box { flex-direction: column; }
+      .search-city { border-left: none; border-top: 1px solid #e5e5e5; padding-top: 10px; }
+      .tab-pane.active { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 480px) {
+      .categories-grid { grid-template-columns: repeat(2, 1fr); }
+      .tab-pane.active { grid-template-columns: 1fr; }
+      .stats-bar { grid-template-columns: 1fr 1fr; }
+      .cta-buttons { flex-direction: column; align-items: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <a href="#" class="logo">
+      <span class="logo-bolt">⚡</span>
+      <span class="logo-text">ELEKTRIK.KG</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#services">Кызматтар</a></li>
+      <li><a href="#how-it-works">Кантип иштейт?</a></li>
+      <li><a href="#masters">Электриктер</a></li>
+      <li><a href="#reviews">Пикирлер</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="btn btn-outline" onclick="openModal('login')">Кирүү</button>
+      <button class="btn btn-primary" onclick="openModal('register')">Катталуу</button>
+      <button class="hamburger" id="hamburgerBtn" onclick="toggleMenu()" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-menu-close" onclick="toggleMenu()">✕</button>
+    <a href="#services" onclick="toggleMenu()">Кызматтар</a>
+    <a href="#how-it-works" onclick="toggleMenu()">Кантип иштейт?</a>
+    <a href="#masters" onclick="toggleMenu()">Электриктер</a>
+    <a href="#reviews" onclick="toggleMenu()">Пикирлер</a>
+    <button class="btn btn-primary btn-lg" onclick="toggleMenu(); openModal('register')">Катталуу</button>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-badge reveal">
+      <span>⚡</span> Кыргызстандагы №1 электриктер платформасы
+    </div>
+    <h1 class="reveal reveal-delay-1">
+      Ишенимдүү <span class="accent">электрик</span> табуу<br>
+      эми <span class="accent2">оңой</span>
+    </h1>
+    <p class="hero-sub reveal reveal-delay-2">
+      Бишкек боюнча верификацияланган 1 200+ электрик. Сапат кепилдиги жана коопсуз төлөм.
+    </p>
+    <div class="search-box reveal reveal-delay-3">
+      <input type="text" id="searchInput" placeholder="Кандай кызмат керек? мис: Розетка орнотуу…" />
+      <div class="search-city">📍 Бишкек</div>
+      <button class="btn btn-primary" onclick="handleSearch()">Издөө</button>
+    </div>
+    <div class="quick-tags reveal reveal-delay-4">
+      <span class="tag" onclick="fillSearch('Розетка орнотуу', this)">🔌 Розетка</span>
+      <span class="tag" onclick="fillSearch('Проводка монтаж', this)">⚡ Проводка</span>
+      <span class="tag" onclick="fillSearch('Щит чогутуу', this)">📦 Щит орнотуу</span>
+      <span class="tag" onclick="fillSearch('Жарык орнотуу', this)">💡 Жарык</span>
+      <span class="tag" onclick="fillSearch('Кабель тартуу', this)">🔧 Кабель</span>
+      <span class="tag" onclick="fillSearch('Люстра орнотуу', this)">🔆 Люстра</span>
+      <span class="tag" onclick="fillSearch('Кыска туташуу оңдоо', this)">⚠️ Кыска туташуу</span>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <div class="stats-bar">
+    <div class="stat-item reveal">
+      <span class="stat-num counter" data-target="1250">0</span>
+      <p class="stat-label">Активдүү электриктер</p>
+    </div>
+    <div class="stat-item reveal reveal-delay-1">
+      <span class="stat-num counter" data-target="8900">0</span>
+      <p class="stat-label">Аяктаган заказдар</p>
+    </div>
+    <div class="stat-item reveal reveal-delay-2">
+      <span class="stat-num counter" data-target="98" data-suffix="%">0</span>
+      <p class="stat-label">Канааттанган кардарлар</p>
+    </div>
+    <div class="stat-item reveal reveal-delay-3">
+      <span class="stat-num counter" data-target="15" data-suffix=" мүн">0</span>
+      <p class="stat-label">Орточо жооп берүү убактысы</p>
+    </div>
+  </div>
+
+  <!-- SECURITY -->
+  <div class="security-banner reveal">
+    <div class="sec-item"><span class="sec-icon">🪪</span> Паспорттук верификация</div>
+    <div class="sec-item"><span class="sec-icon">📋</span> Лицензия текшерилген</div>
+    <div class="sec-item"><span class="sec-icon">💳</span> Коопсуз Escrow төлөм</div>
+    <div class="sec-item"><span class="sec-icon">🔄</span> Акча кайтаруу кепилдиги</div>
+  </div>
+
+  <!-- SERVICES -->
+  <section class="section" id="services">
+    <div class="section-header reveal">
+      <span class="eyebrow">Кызматтар</span>
+      <h2>Электр кызматтарынын түрлөрү</h2>
+      <p>Каалаган категорияны тандап, ылайыктуу адисти табыңыз</p>
+    </div>
+    <div class="categories-grid">
+      <div class="cat-card reveal" onclick="fillSearch('Розетка орнотуу')">
+        <span class="cat-emoji">🔌</span>
+        <h3>Розетка / Выключатель</h3>
+        <p class="cat-count">340 электрик</p>
+      </div>
+      <div class="cat-card reveal reveal-delay-1" onclick="fillSearch('Проводка монтаж')">
+        <span class="cat-emoji">⚡</span>
+        <h3>Толук проводка</h3>
+        <p class="cat-count">120 электрик</p>
+      </div>
+      <div class="cat-card reveal reveal-delay-2" onclick="fillSearch('Щит чогутуу')">
+        <span class="cat-emoji">📦</span>
+        <h3>Щит орнотуу</h3>
+        <p class="cat-count">85 электрик</p>
+      </div>
+      <div class="cat-card reveal reveal-delay-3" onclick="fillSearch('Жарык орнотуу')">
+        <span class="cat-emoji">💡</span>
+        <h3>Жарык берүү орнотуу</h3>
+        <p class="cat-count">210 электрик</p>
+      </div>
+      <div class="cat-card reveal" onclick="fillSearch('Кабель тартуу')">
+        <span class="cat-emoji">🔧</span>
+        <h3>Кабель тартуу</h3>
+        <p class="cat-count">160 электрик</p>
+      </div>
+      <div class="cat-card reveal reveal-delay-1" onclick="fillSearch('Люстра орнотуу')">
+        <span class="cat-emoji">🔆</span>
+        <h3>Люстра орнотуу</h3>
+        <p class="cat-count">290 электрик</p>
+      </div>
+      <div class="cat-card reveal reveal-delay-2" onclick="fillSearch('Электр текшерүү')">
+        <span class="cat-emoji">🔍</span>
+        <h3>Электр текшерүү</h3>
+        <p class="cat-count">75 электрик</p>
+      </div>
+      <div class="cat-card reveal reveal-delay-3" onclick="fillSearch('Кыска туташуу оңдоо')">
+        <span class="cat-emoji">⚠️</span>
+        <h3>Кыска туташуу оңдоо</h3>
+        <p class="cat-count">195 электрик</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section how-section" id="how-it-works">
+    <div class="section-header reveal">
+      <span class="eyebrow">Процесс</span>
+      <h2>Бул кантип иштейт?</h2>
+      <p>Жөнөкөй кадамдар менен адисти тапса болот</p>
+    </div>
+    <div class="tabs-wrapper reveal">
+      <div class="tab-btns">
+        <button class="tab-btn active" id="tab-client-btn" onclick="switchHowTab('client')">👤 Кардар үчүн</button>
+        <button class="tab-btn" id="tab-pro-btn" onclick="switchHowTab('pro')">🔧 Электрик үчүн</button>
+      </div>
+      <div class="tab-pane active" id="tab-client">
+        <div class="step-card">
+          <div class="step-num">1</div>
+          <h4>Издөө</h4>
+          <p>Керектүү кызматты же электрикти тандаңыз</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">2</div>
+          <h4>Тандоо</h4>
+          <p>Рейтинг, баа жана пикирлер боюнча чечим кылыңыз</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">3</div>
+          <h4>Заказ берүү</h4>
+          <p>Убакытты жана даректи белгилеп ырастаңыз</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">4</div>
+          <h4>Кабыл алуу</h4>
+          <p>Иш аяктагандан кийин гана төлөм жасалат</p>
+        </div>
+      </div>
+      <div class="tab-pane" id="tab-pro">
+        <div class="step-card">
+          <div class="step-num">1</div>
+          <h4>Катталуу</h4>
+          <p>Профилиңизди толтуруп, тажрыйбаны белгилеңиз</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">2</div>
+          <h4>Текшерүү</h4>
+          <p>Паспорт жана лицензия документтерин жүктөңүз</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">3</div>
+          <h4>Заказ алуу</h4>
+          <p>Жакын жердеги жаңы заказдарга жооп бериңиз</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">4</div>
+          <h4>Киреше</h4>
+          <p>Ар бир бүткөн иштен акча алыңыз</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ELECTRICIANS -->
+  <section class="section" id="masters">
+    <div class="section-header reveal">
+      <span class="eyebrow">Адистер</span>
+      <h2>ТОП Электриктер</h2>
+      <p>Рейтинг жана верификация боюнча тандалган адистер</p>
+    </div>
+    <div class="electricians-grid">
+
+      <!-- Card 1 -->
+      <div class="e-card reveal">
+        <span class="e-badge badge-top">ТОП</span>
+        <div class="e-head">
+          <div class="avatar" style="background: linear-gradient(135deg,#F7B731,#F26419);">
+            МБ<div class="online-dot"></div>
+          </div>
+          <div>
+            <div class="e-name">Мурат уулу Бакыт</div>
+            <div class="e-stars">★★★★★ <span class="e-rating-num">5.0 (287 пикир)</span></div>
+            <div class="e-verified">✔ Верификацияланган · Лицензиялуу</div>
+          </div>
+        </div>
+        <div class="e-stats">
+          <div class="e-stat">
+            <div class="e-stat-label">Тажрыйба</div>
+            <div class="e-stat-val">12 жыл</div>
+          </div>
+          <div class="e-stat">
+            <div class="e-stat-label">Бүткөн иш</div>
+            <div class="e-stat-val">614</div>
+          </div>
+          <div class="e-stat">
+            <div class="e-stat-label">Убакытта аткаруу</div>
+            <div class="e-stat-val">100%</div>
+          </div>
+          <div class="e-stat">
+            <div class="e-stat-label">Жооп берүү</div>
+            <div class="e-stat-val">~8 мүн</div>
+          </div>
+        </div>
+        <div class="e-tags">
+          <span class="e-tag">Проводка</span>
+          <span class="e-tag">Щит орнотуу</span>
+          <span class="e-tag">Жарык</span>
+        </div>
+        <div class="e-price">700 сом <span>/ сааттан</span></div>
+        <button class="btn btn-primary" style="width:100%" onclick="showToast('✅ Заказ кабыл алынды! Мурат уулу Бакыт тез арада байланышат.')">Заказ берүү</button>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="e-card reveal reveal-delay-1">
+        <span class="e-badge badge-top">ТОП</span>
+        <div class="e-head">
+          <div class="avatar" style="background: linear-gradient(135deg,#6366F1,#8B5CF6);">
+            АБ<div class="online-dot"></div>
+          </div>
+          <div>
+            <div class="e-name">Аман Бакиров</div>
+            <div class="e-stars">★★★★★ <span class="e-rating-num">4.9 (412 пикир)</span></div>
+            <div class="e-verified">✔ Верификацияланган · Лицензиялуу</div>
+          </div>
+        </div>
+        <div class="e-stats">
+          <div class="e-stat">
+            <div class="e-stat-label">Тажрыйба</div>
+            <div class="e-stat-val">8 жыл</div>
+          </div>
+          <div class="e-stat">
+            <div class="e-stat-label">Бүткөн иш</div>
+            <div class="e-stat-val">452</div>
+          </div>
+          <div class="e-stat">
+            <div class="e-stat-label">Убакытта аткаруу</div>
+            <div class="e-stat-val">99%</div>
+          </div>
+          <div class="e-stat">
+            <div class="e-stat-label">Жооп берүү</div>
+            <div class="e-stat-val">~12 мүн</div>
+          </div>
+        </div>
+        <div class="e-tags">
+          <span class="e-tag">Розетка</span>
+          <span class="e-tag">Кабель тартуу</span>
+          <span class="e-tag">Люстра</span>
+        </div>
+        <div class="e-price">600 сом <span>/ сааттан</span></div>
+        <button class="btn btn-primary" style="width:100%" onclick="showToast('✅ Заказ кабыл алынды! Аман Бакиров тез арада байланышат.')">Заказ берүү</button>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="e-card reveal reveal-delay-2">
+        <span class="e-badge badge-new">ЖАҢЫ</span>
+        <div class="e-head">
+          <div class="avatar" style="background: linear-gradient(135deg,#22C55E,#16A34A);">
+            ИР
+          </div>
+          <div>
+            <div class="e-name">Искендер Рахимов</div>
+            <div class="e-stars">★★★★☆ <span class="e-rating-num">4.7 (53 пикир)</span></div>
+            <div class="e-verified">✔ Верификацияланган · Лицензиялуу</div>
+          </div>
+        </div>
+        <div class="e-stats">
+          <div class="e-stat">
+            <div class="e-stat-label">Тажрыйба</div>
+            <div class="e-stat-val">3 жыл</div>
+          </div>
+          <div class="e-stat">
+            <div class="e-stat-label">Бүткөн иш</div>
+            <div class="e-stat-val">89</div>
+          </div>
+          <div class="e-stat">
+            <div class="e-stat-label">Убакытта аткаруу</div>
+            <div class="e-stat-val">95%</div>
+          </div>
+          <div class="e-stat">
+            <div class="e-stat-label">Жооп берүү</div>
+            <div class="e-stat-val">~20 мүн</div>
+          </div>
+        </div>
+        <div class="e-tags">
+          <span class="e-tag">Розетка</span>
+          <span class="e-tag">Выключатель</span>
+          <span class="e-tag">Жарык</span>
+        </div>
+        <div class="e-price">500 сом <span>/ сааттан</span></div>
+        <button class="btn btn-primary" style="width:100%" onclick="showToast('✅ Заказ кабыл алынды! Искендер Рахимов тез арада байланышат.')">Заказ берүү</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ANTI FRAUD -->
+  <section class="section anti-fraud-section" id="safety">
+    <div class="section-header reveal">
+      <span class="eyebrow">Коопсуздук</span>
+      <h2>Биз коопсуздукту <span style="color:var(--orange)">кантип</span> камсыз кылабыз?</h2>
+      <p>Ар бир электрик жана ар бир заказ корголгон</p>
+    </div>
+    <div class="anti-fraud-grid">
+      <div>
+        <ul class="fraud-list">
+          <li class="reveal">
+            <div class="fraud-icon">🪪</div>
+            <div class="fraud-text">
+              <h4>Паспорт верификация</h4>
+              <p>Ар бир электриктин жеке документи кол менен текшерилет жана фото салыштырылат.</p>
+            </div>
+          </li>
+          <li class="reveal reveal-delay-1">
+            <div class="fraud-icon">📋</div>
+            <div class="fraud-text">
+              <h4>Электр лицензиясы</h4>
+              <p>Профессионалдык лицензиясы жок адамдар платформага катталбайт.</p>
+            </div>
+          </li>
+          <li class="reveal reveal-delay-2">
+            <div class="fraud-icon">💰</div>
+            <div class="fraud-text">
+              <h4>Escrow төлөм системасы</h4>
+              <p>Акча иш бүтүп, сиз ырасатагандан кийин гана электрикке берилет.</p>
+            </div>
+          </li>
+          <li class="reveal reveal-delay-3">
+            <div class="fraud-icon">⭐</div>
+            <div class="fraud-text">
+              <h4>Чыныгы пикирлер</h4>
+              <p>Пикир калтыруу мүмкүнчүлүгү бекеленген кардарларда гана болот.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <div class="fraud-icon">📞</div>
+            <div class="fraud-text">
+              <h4>24/7 Колдоо кызматы</h4>
+              <p>Каалаган маселе боюнча тоголок сааттык жардам.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <div class="reveal">
+        <div class="protection-card">
+          <h3>🛡️ Коргоо протоколу</h3>
+          <p class="sub">Ар бир электрик 7 этаптан өтөт</p>
+          <div class="protocol-item">
+            <div class="protocol-num">1</div>
+            <span>Жеке аныктоо (паспорт)</span>
+            <span class="protocol-check">✔ Бекем</span>
+          </div>
+          <div class="protocol-item">
+            <div class="protocol-num">2</div>
+            <span>Фото верификация</span>
+            <span class="protocol-check">✔ Бекем</span>
+          </div>
+          <div class="protocol-item">
+            <div class="protocol-num">3</div>
+            <span>Техникалык тест</span>
+            <span class="protocol-check">✔ Бекем</span>
+          </div>
+          <div class="protocol-item">
+            <div class="protocol-num">4</div>
+            <span>Лицензия текшерүү</span>
+            <span class="protocol-check">✔ Бекем</span>
+          </div>
+          <div class="protocol-item">
+            <div class="protocol-num">5</div>
+            <span>Escrow төлөм коргоо</span>
+            <span class="protocol-check">✔ Бекем</span>
+          </div>
+          <div class="protocol-item">
+            <div class="protocol-num">6</div>
+            <span>Сапатты көзөмөлдөө</span>
+            <span class="protocol-check">✔ Бекем</span>
+          </div>
+          <div class="protocol-item">
+            <div class="protocol-num">7</div>
+            <span>Камсыздандыруу</span>
+            <span class="protocol-check">✔ Бекем</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="section reviews-section" id="reviews">
+    <div class="section-header reveal">
+      <span class="eyebrow">Пикирлер</span>
+      <h2>Кардарлар эмне дейт?</h2>
+      <p>Чыныгы кардарлардын тажрыйбасы</p>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card reveal">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Мурат уулу Бакыт абдан кесипкөй адис! Бүт квартирадагы проводканы алмаштырып чыкты. Жумушту так убагында бүтүрдү, тазалыкка да көңүл бурду. Кайра чакырам!"</p>
+        <div class="review-author">
+          <div class="review-avatar">АД</div>
+          <div>
+            <div class="review-name">Айгерим Дюшенова</div>
+            <div class="review-meta">Проводка монтаж · 2 апта мурун</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card reveal reveal-delay-1">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Заказ бергенден 20 мүнөт өтпөй Аман Бакиров келди. Розетка орнотуу иши 30 мүнөттө бүттү. Баасы акылга сыярлык. Сунуштайм!"</p>
+        <div class="review-author">
+          <div class="review-avatar">БУ</div>
+          <div>
+            <div class="review-name">Бакыт Уметов</div>
+            <div class="review-meta">Розетка орнотуу · 1 апта мурун</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card reveal reveal-delay-2">
+        <div class="review-stars">★★★★☆</div>
+        <p class="review-text">"Платформа абдан ыңгайлуу. Эскроу системасы жакты — акчаны иш бүтпөй эле бербейсиң. Искендер да жакшы иштеди, кайра колдонот белем."</p>
+        <div class="review-author">
+          <div class="review-avatar">ЗМ</div>
+          <div>
+            <div class="review-name">Зарина Мамытова</div>
+            <div class="review-meta">Люстра орнотуу · 3 апта мурун</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <h2 class="reveal">Бүгүн эле баштаңыз!</h2>
+    <p class="reveal reveal-delay-1">Платформа бекер. Верификацияланган электриктер күтүп жатат.</p>
+    <div class="cta-buttons reveal reveal-delay-2">
+      <button class="btn btn-primary btn-lg" onclick="openModal('register')">
+        ⚡ Электрик издейм
+      </button>
+      <button class="btn btn-dark btn-lg" onclick="openModal('pro')">
+        🔧 Электрик болуп катталам
+      </button>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-top">
+      <div class="footer-col">
+        <a href="#" class="logo" style="margin-bottom: 14px; display:inline-flex;">
+          <span class="logo-bolt">⚡</span>
+          <span class="logo-text">ELEKTRIK.KG</span>
+        </a>
+        <p class="footer-brand-desc">
+          Кыргызстандагы №1 верификацияланган электриктер маркетплейси. Коопсуз, тез жана сапаттуу.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h4>Платформа</h4>
+        <a href="#services">Кызматтар</a>
+        <a href="#how-it-works">Кантип иштейт?</a>
+        <a href="#masters">Электриктер</a>
+        <a href="#reviews">Пикирлер</a>
+      </div>
+      <div class="footer-col">
+        <h4>Байланыш</h4>
+        <a href="#">📍 Бишкек, Кыргызстан</a>
+        <a href="tel:+996700112233">📞 +996 700 112 233</a>
+        <a href="mailto:info@elektrik.kg">✉️ info@elektrik.kg</a>
+      </div>
+      <div class="footer-col">
+        <h4>Социалдык тармактар</h4>
+        <a href="#">📸 Instagram</a>
+        <a href="#">✈️ Telegram</a>
+        <a href="#">💬 WhatsApp</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 Elektrik.kg. Бардык укуктар корголгон.</p>
+      <p class="made-by">Жасаган: <span>Марсел</span> — бул сайттын жоопкерчилигин өзүнө алды</p>
+      <div style="display:flex; gap:16px;">
+        <a href="#">Колдонуу шарттары</a>
+        <a href="#">Купуялык саясаты</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL -->
+  <div class="modal-overlay" id="modalOverlay" onclick="handleOverlayClick(event)">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal()">✕</button>
+      <div class="modal-title" id="modalTitle">Катталуу</div>
+      <p class="modal-sub" id="modalSub">Платформага кошулуңуз — бекер жана тез</p>
+      <div class="modal-tabs">
+        <button class="modal-tab active" id="modal-tab-client" onclick="switchModalTab('client')">Кардар</button>
+        <button class="modal-tab" id="modal-tab-pro" onclick="switchModalTab('pro')">Электрик</button>
+      </div>
+      <div class="form-group">
+        <label>Аты-жөнүңүз</label>
+        <input type="text" class="form-input" placeholder="Мис: Айбек Мамытов" />
+      </div>
+      <div class="form-group">
+        <label>Телефон номери</label>
+        <input type="tel" class="form-input" placeholder="+996 (700) __ __ __" />
+      </div>
+      <div class="form-group">
+        <label>Сырсөз</label>
+        <input type="password" class="form-input" placeholder="Кеминде 8 символ" />
+      </div>
+      <div class="pro-note" id="proNote">
+        ⚡ Электрик катары катталуу үчүн паспорт жана профессионалдык лицензия жүктөө талап кылынат. Бул маалыматтар текшерилип, 24 саатта ырасталат.
+      </div>
+      <button class="btn btn-primary" style="width:100%; margin-top:4px;" onclick="handleRegister()">
+        Катталууну улантуу →
+      </button>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div id="toast">
+    <span class="toast-icon">⚡</span>
+    <span id="toastMsg">Билдирме</span>
+  </div>
+
+  <script>
+    // ─── NAV SCROLL ───
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 60);
+    });
+
+    // ─── REVEAL ON SCROLL ───
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('visible');
+          revealObserver.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+    // ─── COUNTER ANIMATION ───
+    const counterObserver = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (!e.isIntersecting) return;
+        const el = e.target;
+        const target = +el.getAttribute('data-target');
+        const suffix = el.getAttribute('data-suffix') || '';
+        let current = 0;
+        const duration = 1800;
+        const step = target / (duration / 16);
+
+        const update = () => {
+          current = Math.min(current + step, target);
+          el.textContent = Math.floor(current) + suffix;
+          if (current < target) requestAnimationFrame(update);
+        };
+        requestAnimationFrame(update);
+        counterObserver.unobserve(el);
+      });
+    }, { threshold: 0.5 });
+
+    document.querySelectorAll('.counter').forEach(el => counterObserver.observe(el));
+
+    // ─── HERO SEARCH ───
+    function fillSearch(text, tagEl) {
+      document.getElementById('searchInput').value = text;
+      document.querySelectorAll('.tag').forEach(t => t.classList.remove('active'));
+      if (tagEl) tagEl.classList.add('active');
+      showToast('🔍 Тандалды: ' + text);
+    }
+
+    function handleSearch() {
+      const val = document.getElementById('searchInput').value.trim();
+      if (!val) {
+        showToast('⚠️ Кызмат түрүн жазыңыз');
+        return;
+      }
+      showToast('🔍 Издөө башталды: ' + val);
+    }
+
+    // ─── HOW IT WORKS TABS ───
+    function switchHowTab(type) {
+      document.getElementById('tab-client').classList.remove('active');
+      document.getElementById('tab-pro').classList.remove('active');
+      document.getElementById('tab-client-btn').classList.remove('active');
+      document.getElementById('tab-pro-btn').classList.remove('active');
+
+      document.getElementById('tab-' + type).classList.add('active');
+      document.getElementById('tab-' + type + '-btn').classList.add('active');
+    }
+
+    // ─── MODAL ───
+    function openModal(type) {
+      document.getElementById('modalOverlay').classList.add('open');
+      if (type === 'pro') {
+        switchModalTab('pro');
+      } else {
+        switchModalTab('client');
+      }
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal() {
+      document.getElementById('modalOverlay').classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    function handleOverlayClick(e) {
+      if (e.target === document.getElementById('modalOverlay')) closeModal();
+    }
+
+    window.addEventListener('keydown', e => {
+      if (e.key === 'Escape') closeModal();
+    });
+
+    function switchModalTab(type) {
+      document.getElementById('modal-tab-client').classList.toggle('active', type === 'client');
+      document.getElementById('modal-tab-pro').classList.toggle('active', type === 'pro');
+      document.getElementById('proNote').classList.toggle('show', type === 'pro');
+    }
+
+    function handleRegister() {
+      closeModal();
+      showToast('✅ Каттоо ийгиликтүү! Кош келиңиз!');
+    }
+
+    // ─── MOBILE MENU ───
+    function toggleMenu() {
+      document.getElementById('mobileMenu').classList.toggle('open');
+    }
+
+    // ─── TOAST ───
+    let toastTimer = null;
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toastMsg').textContent = msg;
+      toast.classList.add('show');
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove('show'), 4000);
+    }
+  </script>
+</body>
+</html>
